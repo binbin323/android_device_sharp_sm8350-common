@@ -1,0 +1,61 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+on early-init
+    # Preload Sharp kernel modules
+    exec u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules \
+        touchevent_notifier ml630q790_lib sh_smem
+
+on fs
+    chmod 0707 /mnt/vendor/persist/data
+    chmod 0606 /mnt/vendor/persist/data/audio
+
+on post-fs-data
+    # Backlight
+    chown system system /sys/class/backlight/panel0-backlight/brightness
+    chmod 0664 /sys/class/backlight/panel0-backlight/brightness
+
+    # Charger / Battery
+    chmod 0664 /sys/class/power_supply/battery/uevent
+    chmod 0664 /sys/class/power_supply/wireless/uevent
+    chmod 0664 /sys/class/power_supply/usb/uevent
+
+    # Touchpanel (Parade TrueTouch)
+    chmod 0660 /sys/bus/i2c/devices/4-0024/wake_event
+    chown root system /sys/bus/i2c/devices/4-0024/wake_event
+    chown system system /sys/bus/i2c/devices/4-0024/fw_report_rate
+    chown root system /sys/class/shtps
+    chown root system /sys/class/shtps/intr2_test_node
+    chown root system /sys/class/shtps/intr2_enable
+    chown root system /sys/class/shtps/aoi_enable
+    chown root system /sys/class/shtps/aoi_set
+
+    # Proximity checker
+    chmod 0660 /sys/bus/platform/devices/prxchk/request
+    chown root system /sys/bus/platform/devices/prxchk/request
+    chmod 0660 /sys/bus/platform/devices/prxchk/proximity_value
+    chown root system /sys/bus/platform/devices/prxchk/proximity_value
+
+    # Qualcomm Ultrasonic Fingerprint (QFP)
+    mkdir /data/vendor/misc 01771 system system
+    mkdir /data/vendor/misc/qti_fp 0770 system system
+    mkdir /mnt/vendor/persist/qti_fp 0770 system system
+    copy /vendor/etc/qfp_config.txt /data/vendor/misc/qti_fp/qfp_config.txt
+    chmod 0666 /data/vendor/misc/qti_fp/qfp_config.txt
+    chown system system /data/vendor/misc/qti_fp/qfp_config.txt
+
+on boot
+    chown system system /sys/module/sh_systime/parameters/timestamp_point
+    chown root system /config/usb_gadget/g1
+
+    # Load Sharp hardware kernel modules
+    exec_background u:r:vendor_modprobe:s0 -- /vendor/bin/modprobe -a -d /vendor/lib/modules \
+        p73 pn553_i2c proximity_checker pt pt_i2c pt_loader pt_device_access shbatt_kerl sh_systime
+
+    # Enable QFP touch integration
+    setprop persist.vendor.qfp.enable_pv 4
+    write /sys/class/shtps/intr2_enable "1"
+    write /sys/class/shtps/aoi_enable "1"

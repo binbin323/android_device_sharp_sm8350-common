@@ -1,0 +1,45 @@
+#
+# Copyright (C) 2026 The LineageOS Project
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+# Base path for all VM's
+firmware_directories /vendor/vm-system/
+
+# TrustedUI VM
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.mdt system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b00 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b01 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b02 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b03 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b04 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b05 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b06 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b07 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b08 system "/vendor/bin/vmmgr -r"
+external_firmware_handler /devices/platform/soc/soc:qcom,trustedvm@d0800000/firmware/trustedvm.b09 system "/vendor/bin/vmmgr -r"
+
+# Sharp Sensor Hub
+/dev/shub_io_acc          0660   system     system
+/dev/shub_io_gamerot      0660   system     system
+/dev/shub_io_georv        0660   system     system
+/dev/shub_io_grav         0660   system     system
+/dev/shub_io_gyro         0660   system     system
+/dev/shub_io_gyrounc      0660   system     system
+/dev/shub_io_linearacc    0660   system     system
+/dev/shub_io_mag          0660   system     system
+/dev/shub_io_magunc       0660   system     system
+/dev/shub_io_mcu          0660   system     system
+/dev/shub_io_ori          0660   system     system
+/dev/shub_io_pedo         0660   system     system
+/dev/shub_io_pedodet      0660   system     system
+/dev/shub_io_rvect        0660   system     system
+/dev/shub_io_significant  0660   system     system
+/dev/shub_io_exif         0660   system     system
+/dev/shub_io_diag         0660   system     system
+/dev/shub_io_devori       0660   system     system
+
+# NXP NFC / eSE
+/dev/pn553                0660   nfc        nfc
+/dev/p73                  0660   secure_element secure_element
