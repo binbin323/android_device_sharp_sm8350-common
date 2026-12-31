@@ -25,23 +25,14 @@ value:2908
 [AID_VENDOR_QTR]
 value:2909
 
-[AID_VENDOR_IDD]
-value:2987
+[AID_VENDOR_FELICA]
+value:5901
 
-[AID_VENDOR_TRIMAREA]
-value:2993
+[AID_VENDOR_FELICA_GR]
+value:5902
 
-[AID_VENDOR_SECUREDATAMGR_CLIENT]
-value:2996
-
-[AID_VENDOR_TAD]
-value:2997
-
-[AID_VENDOR_TA_QMI]
-value:2998
-
-[AID_VENDOR_CRASHDUMP]
-value:2999
+[AID_VENDOR_NFCSETTINGS]
+value:5903
 
 [bt_firmware/]
 mode: 0771
@@ -90,12 +81,6 @@ mode: 0755
 user: AID_SYSTEM
 group: AID_SYSTEM
 caps: NET_BIND_SERVICE
-
-[system/etc/default-permissions/pre_grant_permissions_oem.xml]
-mode: 0640
-user: AID_ROOT
-group: AID_SYSTEM
-caps: 0
 
 [system/vendor/bin/cnd]
 mode: 0755
@@ -252,4 +237,3 @@ mode: 0771
 user: AID_SYSTEM
 group: AID_SYSTEM
 caps: 0
-
