@@ -1,6 +1,6 @@
 #!/usr/bin/env -S PYTHONPATH=../../../tools/extract-utils python3
 #
-# SPDX-FileCopyrightText: 2024 The LineageOS Project
+# SPDX-FileCopyrightText: 2024-2026 The LineageOS Project
 # SPDX-License-Identifier: Apache-2.0
 #
 
@@ -20,7 +20,6 @@ from extract_utils.main import (
 namespace_imports = [
     'hardware/qcom-caf/sm8350',
     'hardware/qcom-caf/wlan',
-    'hardware/sony',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/dataservices',
@@ -42,6 +41,7 @@ lib_fixups: lib_fixups_user_type = {
         'com.qualcomm.qti.imscmservice@2.2',
         'com.qualcomm.qti.uceservice@2.0',
         'com.qualcomm.qti.uceservice@2.1',
+        'com.qualcomm.qti.uceservice@2.2',
         'libmmosal',
         'vendor.qti.diaghal@1.0',
         'vendor.qti.hardware.data.cne.internal.api@1.0',
@@ -64,47 +64,12 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'system/framework/WfdCommon.jar': blob_fixup()
-        .apktool_patch('blob-patches/WfdCommon.patch'),
-    'system_ext/lib64/libwfdservice.so': blob_fixup()
-        .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
-    (
-        'vendor/bin/hw/vendor.semc.hardware.extlight-service.somc',
-        'vendor/lib64/libcammw.so',
-        'vendor/lib64/vendor.semc.hardware.extlight-V1-ndk_platform.so',
-    ): blob_fixup()
-        .replace_needed('android.hardware.light-V1-ndk_platform.so', 'android.hardware.light-V1-ndk.so'),
-    (
-        'vendor/lib64/vendor.somc.camera.device@3.2-impl.so',
-        'vendor/lib64/vendor.somc.camera.device@3.3-impl.so',
-        'vendor/lib64/vendor.somc.camera.device@3.4-impl.so',
-        'vendor/lib64/vendor.somc.camera.device@3.5-impl.so',
-        'vendor/bin/hw/vendor.somc.hardware.camera.provider@1.0-service',
-    ): blob_fixup()
-        .replace_needed('libutils.so', 'libutils-v32.so'),
-    (
-        'vendor/lib/libiVptApi.so',
-        'vendor/lib64/libiVptApi.so',
-    ): blob_fixup()
-        .add_needed('libiVptLibC.so'),
-    (
-        'vendor/lib/libiVptLibC.so',
-        'vendor/lib64/libiVptLibC.so',
-    ): blob_fixup()
-        .add_needed('libcrypto.so')
-        .add_needed('libiVptHkiDec.so'),
     (
         'vendor/lib/mediadrm/libwvdrmengine.so',
-        'vendor/lib/libwvhidl.so',
         'vendor/lib64/mediadrm/libwvdrmengine.so',
         'vendor/lib64/libwvhidl.so',
     ): blob_fixup()
         .add_needed('libcrypto_shim.so'),
-    (
-        'vendor/lib64/libsomc_camerahal.so',
-        'vendor/lib64/libsomc_chokoballpal.so',
-    ): blob_fixup()
-        .replace_needed('libui.so', 'libui-v34.so'),
     (
         'vendor/lib64/libdpps.so',
         'vendor/lib64/liblearningmodule.so',
@@ -115,7 +80,7 @@ blob_fixups: blob_fixups_user_type = {
 
 module = ExtractUtilsModule(
     'sm8350-common',
-    'sony',
+    'sharp',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
