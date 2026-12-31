@@ -70,9 +70,7 @@ BOARD_KERNEL_SEPARATED_DTBO := true
 TARGET_KERNEL_ARCH := arm64
 TARGET_KERNEL_SOURCE := kernel/sharp/sm8350
 TARGET_KERNEL_CONFIG := \
-    gki_defconfig \
-    vendor/lahaina_GKI.config \
-    vendor/lahaina_QGKI.config
+    vendor/lahaina-qgki_defconfig
 
 # Kernel modules
 BOARD_VENDOR_KERNEL_MODULES_BLOCKLIST_FILE := $(COMMON_PATH)/modules.blocklist
