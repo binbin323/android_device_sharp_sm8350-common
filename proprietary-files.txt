@@ -1065,6 +1065,8 @@ vendor/lib/libwfdcommonutils_proprietary.so
 vendor/lib64/libbattlog.so
 vendor/lib64/libjson.so
 vendor/lib64/libqti-iopd-client-vendor.so
+vendor/lib/libqti-perfd-client.so
+vendor/lib64/libqti-perfd-client.so
 vendor/lib64/libqti-perfd-client-vendor.so
 vendor/lib64/libqti-util-vendor.so
 vendor/lib64/vendor.sharp.hardware.thermal@1.0.so
