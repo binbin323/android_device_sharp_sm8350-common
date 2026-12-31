@@ -130,7 +130,6 @@
         <boolean name="show_wfc_location_privacy_policy_bool" value="true" />
         <boolean name="show_blocking_pay_phone_option_bool" value="true" />
         <boolean name="use_wfc_home_network_mode_in_roaming_network_bool" value="true" />
-        <string name="gps.nfw_proxy_apps">com.sonymobile.gps.locationattribution</string>
         <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
         <boolean name="show_single_operator_row_in_choose_network_setting_bool" value="false" />
         <string name="smart_forwarding_config_component_name_string">com.android.settings/.sim.smartForwarding.SmartForwardingActivity</string>
@@ -227,11 +226,9 @@
     </carrier_config>
     <carrier_config board="lahaina">
         <boolean name="carrier_volte_available_bool" value="false" />
-        <string name="smart_forwarding_config_component_name_string">com.sonymobile.telephony.extension/.dsr.DSReachabilitySetting</string>
     </carrier_config>
     <carrier_config board="lito">
         <boolean name="carrier_volte_available_bool" value="false" />
-        <string name="smart_forwarding_config_component_name_string">com.sonymobile.telephony.extension/.dsr.DSReachabilitySetting</string>
     </carrier_config>
     <carrier_config cid="2100" name="Y!mobile">
         <boolean name="hide_preset_apn_details_bool" value="true" />
@@ -307,7 +304,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">au</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="true" />
@@ -9021,7 +9017,6 @@
             <item value="mcx:50" />
             <item value="xcap:50" />
         </string-array>
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.dcm/.DcmCallRedirectionService</string>
         <string-array name="missed_incoming_call_sms_pattern_string_array" num="0" />
         <int name="imsi_key_availability_int" value="2" />
         <string name="imsi_key_download_url_string">https://cert.m-zone.jp/getPublicKeyForAndroid</string>
@@ -9260,7 +9255,6 @@
         <int name="ims_dtmf_tone_delay_int" value="215" />
         <boolean name="carrier_volte_available_bool" value="true" />
         <string name="gps.lpp_profile">0</string>
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.sbm/.SbmCallRedirectionService</string>
         <string-array name="carrier_certificate_string_array" num="1">
             <item value="8CD14DE82459630273B8D4C4F0C7C042FA0EF419C2B76A0AAD3D7A0646B015B9" />
         </string-array>
@@ -9387,7 +9381,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">au</string>
         <boolean name="enabledMMS" value="false" />
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
@@ -9492,7 +9485,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">UQ mobile</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="true" />
@@ -9572,7 +9564,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">povo</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="true" />
@@ -9706,7 +9697,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">au</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="true" />
@@ -9823,7 +9813,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">UQ mobile</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="true" />
@@ -9916,7 +9905,6 @@
         <boolean name="disable_charge_indication_bool" value="true" />
         <boolean name="disable_dun_apn_while_roaming_with_preset_apn_bool" value="true" />
         <boolean name="format_incoming_number_to_national_for_jp_bool" value="true" />
-        <string name="call_redirection_service_component_name_string">com.sonymobile.supplementallyservice.kddi/.KddiCallRedirectionService</string>
         <string name="carrier_name_string">povo</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="hide_lte_plus_data_icon_bool" value="true" />
