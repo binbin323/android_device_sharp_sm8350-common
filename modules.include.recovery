@@ -4,6 +4,7 @@ q6_notifier_dlkm.ko
 q6_pdr_dlkm.ko
 snd_event_dlkm.ko
 touchevent_notifier.ko
+proximity_checker.ko
 pt.ko
 pt_i2c.ko
 pt_loader.ko
