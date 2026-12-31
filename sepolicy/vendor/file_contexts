@@ -1,0 +1,9 @@
+# NXP NFC / eSE
+/dev/pn553                      u:object_r:nfc_device:s0
+/dev/p73                        u:object_r:secure_element_device:s0
+
+# Sharp Sensor Hub
+/dev/shub_io_.*                 u:object_r:sharp_shub_device:s0
+
+# Sharp Durable partition
+/durable(/.*)?                  u:object_r:vendor_durable_file:s0

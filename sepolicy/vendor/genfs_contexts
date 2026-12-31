@@ -1,0 +1,1 @@
+genfscon sysfs /class/shtps u:object_r:sysfs_sharp_touch:s0
