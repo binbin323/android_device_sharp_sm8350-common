@@ -43,9 +43,6 @@ on post-fs-data
     mkdir /data/vendor/misc 01771 system system
     mkdir /data/vendor/misc/qti_fp 0770 system system
     mkdir /mnt/vendor/persist/qti_fp 0770 system system
-    copy /vendor/etc/qfp_config.txt /data/vendor/misc/qti_fp/qfp_config.txt
-    chmod 0666 /data/vendor/misc/qti_fp/qfp_config.txt
-    chown system system /data/vendor/misc/qti_fp/qfp_config.txt
 
 on boot
     chown system system /sys/module/sh_systime/parameters/timestamp_point
