@@ -1,1 +1,3 @@
 genfscon sysfs /class/shtps u:object_r:sysfs_sharp_touch:s0
+genfscon sysfs /devices/platform/soc/990000.i2c/i2c-4/4-0024/lpwg u:object_r:vendor_sysfs_sensors:s0
+genfscon sysfs /devices/platform/soc/990000.i2c/i2c-4/4-0024/wake_event u:object_r:vendor_sysfs_sensors:s0
