@@ -45,7 +45,10 @@
     <bool name="config_powerDecoupleAutoSuspendModeFromDisplay">true</bool>
     <bool name="config_powerDecoupleInteractiveModeFromDisplay">false</bool>
     <bool name="config_enableBurnInProtection">true</bool>
-    <bool name="config_supportDoubleTapWake">true</bool>
+    <!-- Parade exposes double tap through the Sharp wake-up sensor. -->
+    <bool name="config_supportDoubleTapWake">false</bool>
+    <string name="config_dozeDoubleTapSensorType" translatable="false">jp.co.sharp.sensor.double_touch</string>
+    <bool name="config_dozeDoubleTapGestureEnabled">true</bool>
 
     <!-- USB Tethering -->
     <string-array translatable="false" name="config_tether_usb_regexs">
