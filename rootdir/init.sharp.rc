@@ -24,6 +24,8 @@ on post-fs-data
     chmod 0664 /sys/class/power_supply/usb/uevent
 
     # Touchpanel (Parade TrueTouch)
+    chmod 0664 /sys/bus/i2c/devices/4-0024/lpwg
+    chown root system /sys/bus/i2c/devices/4-0024/lpwg
     chmod 0660 /sys/bus/i2c/devices/4-0024/wake_event
     chown root system /sys/bus/i2c/devices/4-0024/wake_event
     chown system system /sys/bus/i2c/devices/4-0024/fw_report_rate
