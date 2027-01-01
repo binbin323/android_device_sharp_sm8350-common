@@ -78,6 +78,8 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/etc/seccomp_policy/codec2.vendor.base-arm.policy': blob_fixup()
         .regex_replace('mremap: arg3 == 3', 'mremap: 1'),
+    'vendor/etc/vintf/manifest/c2_manifest_vendor.xml': blob_fixup()
+        .regex_replace(r'(?m)^[ \t]*<instance>dolby</instance>[ \t]*\r?\n', ''),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
