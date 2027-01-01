@@ -210,6 +210,8 @@ PRODUCT_PACKAGES += \
     fstab.default.vendor_ramdisk
 
 # Display
+$(call soong_config_set_bool,qtidisplay,legacy_sdm_resource_info,true)
+
 PRODUCT_PACKAGES += \
     android.hardware.graphics.mapper@3.0-impl-qti-display \
     android.hardware.graphics.mapper@4.0-impl-qti-display \
