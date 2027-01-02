@@ -300,9 +300,14 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.sensors@2.0-service.multihal
 
+# SharpParts
+PRODUCT_PACKAGES += \
+    SharpParts
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    hardware/sharp \
     vendor/qcom/opensource/usb/etc
 
 # Telephony
