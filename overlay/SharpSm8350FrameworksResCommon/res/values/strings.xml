@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Qualcomm 3D Sonic Max (QFP) vendor acquired messages, indexed by vendorCode (-status). -->
+    <string-array name="fingerprint_acquired_vendor">
+        <item></item> <!-- 0 -->
+        <item></item> <!-- 1 -->
+        <item></item> <!-- 2 -->
+        <item></item> <!-- 3: QFP_LOW_COVERAGE (mapped to PARTIAL) -->
+        <item></item> <!-- 4 -->
+        <item></item> <!-- 5: QFP_LOW_QUALITY (mapped to INSUFFICIENT) -->
+        <item></item> <!-- 6: QFP_DIRTY_SURFACE (mapped to IMAGER_DIRTY) -->
+        <item></item> <!-- 7 -->
+        <item></item> <!-- 8 -->
+        <item></item> <!-- 9 -->
+        <item></item> <!-- 10 -->
+        <item>Couldn\'t process fingerprint. Press firmly and try again.</item> <!-- 11: QFP_FILTERED_LOW_QUALITY -->
+        <item>Couldn\'t verify fingerprint. Please try again.</item> <!-- 12: QFP_LIVENESS_FAILURE -->
+        <item></item> <!-- 13 -->
+        <item>Move your finger slightly</item> <!-- 14: QFP_MOVE_FINGER -->
+        <item>Lift your finger and try again</item> <!-- 15: QFP_LIFT_FINGER -->
+        <item></item> <!-- 16: QFP_HOLD_FINGER_ON_SENSOR (mapped to TOO_FAST) -->
+        <item>This fingerprint is already enrolled</item> <!-- 17: QFP_FINGERPRINT_EXISTS -->
+        <item></item> <!-- 18: QFP_ENROLL_CAPTURE_COMPLETE -->
+        <item></item> <!-- 19: QFP_FINGER_DETECTED -->
+        <item>Finger lifted too soon. Press and hold on the sensor.</item> <!-- 20: QFP_FINGER_REMOVED -->
+        <item>Move your finger slightly and press firmly</item> <!-- 21: QFP_ENROLL_DIFFICULT -->
+        <item>This fingerprint is already enrolled</item> <!-- 22: QFP_FINGER_EXISTS -->
+    </string-array>
+</resources>

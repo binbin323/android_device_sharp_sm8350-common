@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Qualcomm 3D Sonic Max (QFP) vendor acquired messages, indexed by vendorCode (-status). -->
+    <string-array name="fingerprint_acquired_vendor">
+        <item></item> <!-- 0 -->
+        <item></item> <!-- 1 -->
+        <item></item> <!-- 2 -->
+        <item></item> <!-- 3 -->
+        <item></item> <!-- 4 -->
+        <item></item> <!-- 5 -->
+        <item></item> <!-- 6 -->
+        <item></item> <!-- 7 -->
+        <item></item> <!-- 8 -->
+        <item></item> <!-- 9 -->
+        <item></item> <!-- 10 -->
+        <item>无法识别指纹，请用力按稳后重试</item> <!-- 11: QFP_FILTERED_LOW_QUALITY -->
+        <item>无法验证指纹，请重试</item> <!-- 12: QFP_LIVENESS_FAILURE -->
+        <item></item> <!-- 13 -->
+        <item>请稍微移动手指位置</item> <!-- 14: QFP_MOVE_FINGER -->
+        <item>请抬起手指后重试</item> <!-- 15: QFP_LIFT_FINGER -->
+        <item></item> <!-- 16 -->
+        <item>此指纹已录入，请换一根手指</item> <!-- 17: QFP_FINGERPRINT_EXISTS -->
+        <item></item> <!-- 18 -->
+        <item></item> <!-- 19 -->
+        <item>手指抬起过快，请按住传感器稍久一点</item> <!-- 20: QFP_FINGER_REMOVED -->
+        <item>请调整手指位置并用力按稳</item> <!-- 21: QFP_ENROLL_DIFFICULT -->
+        <item>此指纹已录入，请换一根手指</item> <!-- 22: QFP_FINGER_EXISTS -->
+    </string-array>
+</resources>

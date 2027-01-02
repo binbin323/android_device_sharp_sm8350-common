@@ -154,6 +154,7 @@ ro.netflix.bsp_rev=Q875-32408-1
 
 # Fingerprint (Qualcomm 3D Sonic Max)
 persist.vendor.qfp=true
+persist.vendor.qfp.enable_td=1 0 50 50
 
 # FRP
 ro.frp.pst=/dev/block/bootdevice/by-name/frp
